@@ -22,7 +22,7 @@ Call this to set the PWM level for a channel.
 #### void setLED(uint8_t lednum, uint16_t r, uint16_t g, uint16_t b);
 Call this to set the RGB value for a group of 6 channels
 
-- lednum = LED number (channel number of the "red" pin divided by 3)
+- lednum = LED number (channel number of the "red" pin divided by 6)
 - r = red level
 - g = green level
 - b = blue level
@@ -30,7 +30,7 @@ Call this to set the RGB value for a group of 6 channels
 #### void setLEDw(uint8_t lednum, uint16_t r, uint16_t g, uint16_t b, uint16_t cw, uint16_t ww);
 Call this to set the RGB + CCT values for a group of 6 channels
 
-- lednum = LED number (channel number of the "red" pin divided by 3)
+- lednum = LED number (channel number of the "red" pin divided by 6)
 - r = red level
 - g = green level
 - b = blue level
@@ -40,13 +40,13 @@ Call this to set the RGB + CCT values for a group of 6 channels
 #### void setextra(uint8_t lednum, uint16_t i);
 Call this to set the unused 6th channel
 
-- lednum = LED number (channel number of the "red" pin divided by 3)
-- i = red level
+- lednum = channel number
+- i = level of channel 6 pin
 
 #### void getLED(uint8_t lednum, uint16_t r, uint16_t g, uint16_t b);
 Call this to get the RGB + CCT values for a group of 6 channels
 
-- lednum = LED number (channel number of the "red" pin divided by 3)
+- lednum = LED number (channel number of the "red" pin divided by 6)
 - r = red level
 - g = green level
 - b = blue level
